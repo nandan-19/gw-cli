@@ -10,7 +10,11 @@
     "gw": "./bin/gw.js"
   },
   "dependencies": {
+    "chalk": "^5.5.0",
     "commander": "^14.0.0",
-    "inquirer": "^12.9.2"
+    "figlet": "^1.8.2",
+    "gradient-string": "^2.0.2",
+    "inquirer": "^9.3.7",
+    "ora": "^7.0.1"
   }
 }

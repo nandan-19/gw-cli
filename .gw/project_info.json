@@ -1,0 +1,14 @@
+{
+  "scannedAt": "2025-08-15T11:20:37.126Z",
+  "gitPresent": true,
+  "projectTree": "Too many parameters - -I\r\n",
+  "branches": "* master\n",
+  "recentCommits": "* a69cb3c | kroolo-Nikhil | 20 minutes ago | My first commit with ghost writer :)\n* 4bc3e3c | kroolo-Nikhil | 45 minutes ago | my first commit with gw",
+  "gitStatus": "## master\n M lib/init.js\n M lib/logUpdate.js\n M lib/scanner.js\n M package.json\n",
+  "stagedDiff": "",
+  "dependencies": "ghost-writer@1.0.0 C:\\Users\\Navya\\OneDrive\\Desktop\\ghost-writer\n+-- chalk@5.5.0\n+-- commander@14.0.0\n+-- figlet@1.8.2\n+-- gradient-string@2.0.2\n+-- inquirer@9.3.7\n`-- ora@7.0.1\n\n",
+  "configs": {
+    "package.json": "{\n  \"name\": \"ghost-writer\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A developer assistant CLI\",\n  \"license\": \"ISC\",\n  \"author\": \"\",\n  \"type\": \"module\",\n  \"main\": \"lib/index.js\",\n  \"bin\": {\n    \"gw\": \"./bin/gw.js\"\n  },\n  \"dependencies\": {\n    \"chalk\": \"^5.5.0\",\n    \"commander\": \"^14.0.0\",\n    \"figlet\": \"^1.8.2\",\n    \"gradient-string\": \"^2.0.2\",\n    \"inquirer\": \"^9.3.7\",\n    \"ora\": \"^7.0.1\"\n  }\n}\n",
+    ".gitignore": "\r\n# Node dependencies\r\nnode_modules/\r\n\r\n# Logs\r\nlogs\r\n*.log\r\nnpm-debug.log*\r\nyarn-debug.log*\r\nyarn-error.log*\r\n\r\n# Environment variables\r\n.env\r\n.env.local\r\n.env.*.local\r\n\r\n# Build output\r\ndist/\r\nbuild/\r\nout/\r\n\r\n# Temporary files\r\n.tmp/\r\ntemp/\r\n\r\n# OS generated files\r\n.DS_Store\r\nThumbs.db\r\n\r\n# IDE specific\r\n.vscode/\r\n.idea/\r\n*.swp\r\n\r\n# Coverage reports\r\ncoverage/\r\n\r\n# Optional npm package lock files\r\npackage-lock.json\r\nyarn.lock\r\npnpm-lock.yaml\r\n"
+  }
+}
