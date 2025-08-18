@@ -1,5 +1,7 @@
 {
   "added": [],
   "removed": [],
-  "modified": []
+  "modified": [
+    "lib\\scanner.js"
+  ]
 }

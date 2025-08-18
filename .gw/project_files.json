@@ -1,5 +1,11 @@
 [
   {
+    "relativePath": "lib\\diffUtils.js",
+    "hash": "e359eed7bafdfe6b34f5a276cc234aee8d50beb1cf36a98ea812573291611a98",
+    "size": 509,
+    "lastModified": "2025-08-18T09:31:30.179Z"
+  },
+  {
     "relativePath": "lib\\gitHooks.js",
     "hash": "d3c89798624d7c9ea950ff87d9dfac95d7cb514a7fa0e292a106cc58daf0157a",
     "size": 1749,
@@ -7,9 +13,9 @@
   },
   {
     "relativePath": "lib\\init.js",
-    "hash": "a01b9b7d9be9f82d7d3dbffb18c51c5ecc18483b5d26e843b2dbcda923d6fd51",
-    "size": 1825,
-    "lastModified": "2025-08-18T07:37:51.691Z"
+    "hash": "5287514d8b7faf2a10952d27f9f8bc14d941a6e0ff2bc6af59a0806c939f01e2",
+    "size": 1955,
+    "lastModified": "2025-08-18T09:47:27.258Z"
   },
   {
     "relativePath": "lib\\logUpdate.js",
@@ -19,9 +25,9 @@
   },
   {
     "relativePath": "lib\\scanner.js",
-    "hash": "6fab8a5a6e2dd76cae1269eb52e06649a58108c4499de1c42035400283b1b4de",
-    "size": 6013,
-    "lastModified": "2025-08-18T08:28:56.108Z"
+    "hash": "84839ef0f6266cd567a23e4d00a7764361e02a71cf3c0dd8237980d8d8bb51cb",
+    "size": 6169,
+    "lastModified": "2025-08-18T09:47:43.941Z"
   },
   {
     "relativePath": "lib\\utils.js",
@@ -30,15 +36,21 @@
     "lastModified": "2025-08-18T07:37:05.905Z"
   },
   {
+    "relativePath": "lib\\watcher.js",
+    "hash": "a4b9d0b3888513b433e753cf1e70d806de6b075b34d82fc3f603cfb4820627fe",
+    "size": 1628,
+    "lastModified": "2025-08-18T09:32:19.493Z"
+  },
+  {
     "relativePath": "package-lock.json",
-    "hash": "32c99cbc1ca7fd4113f7c5c09deee4cc8c09cb1b8da2643e76e9ab0b22cbe834",
-    "size": 31932,
-    "lastModified": "2025-08-15T11:20:06.434Z"
+    "hash": "f3ecef9b5a5edda2a08367572b49a82c4d3f0473de781c8d3839eea94bc20d3f",
+    "size": 33246,
+    "lastModified": "2025-08-18T09:49:51.089Z"
   },
   {
     "relativePath": "package.json",
-    "hash": "73aff4eedc8e474a4557776be4cd438dd184af0df012f445dd549c767c84afcc",
-    "size": 398,
-    "lastModified": "2025-08-15T11:20:06.380Z"
+    "hash": "efa16554c95855efac7603c468fa7abc530c9efaa7c2ec3b2f9710c920efd7e3",
+    "size": 446,
+    "lastModified": "2025-08-18T09:49:51.055Z"
   }
 ]
