@@ -1,5 +1,21 @@
 {
-  "added": [],
-  "removed": [],
-  "modified": []
+  "added": [
+    "lib\\setupGitHooks.js",
+    "scan.js",
+    "scanners\\constants.js",
+    "scanners\\dependencyScanner.js",
+    "scanners\\fileScanner.js",
+    "scanners\\gitUtils.js",
+    "scanners\\projectScanner.js",
+    "scanners\\snapshot.js",
+    "scanners\\treeBuilder.js"
+  ],
+  "removed": [
+    "lib\\gitHooks.js",
+    "lib\\scanner.js"
+  ],
+  "modified": [
+    "lib\\init.js",
+    "lib\\logUpdate.js"
+  ]
 }

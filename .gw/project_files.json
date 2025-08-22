@@ -3,54 +3,96 @@
     "relativePath": "lib\\diffUtils.js",
     "hash": "e359eed7bafdfe6b34f5a276cc234aee8d50beb1cf36a98ea812573291611a98",
     "size": 509,
-    "lastModified": "2025-08-18T09:31:30.179Z"
-  },
-  {
-    "relativePath": "lib\\gitHooks.js",
-    "hash": "d3c89798624d7c9ea950ff87d9dfac95d7cb514a7fa0e292a106cc58daf0157a",
-    "size": 1749,
-    "lastModified": "2025-08-18T07:37:17.293Z"
+    "lastModified": "2025-08-22T10:13:22.933Z"
   },
   {
     "relativePath": "lib\\init.js",
-    "hash": "5287514d8b7faf2a10952d27f9f8bc14d941a6e0ff2bc6af59a0806c939f01e2",
-    "size": 1955,
-    "lastModified": "2025-08-18T09:47:27.258Z"
+    "hash": "e0a0ba9cb27ada4fac535c5b5c39612b2ed326bbb28b6ad5ca808f79f7501ec2",
+    "size": 2050,
+    "lastModified": "2025-08-22T10:24:06.126Z"
   },
   {
     "relativePath": "lib\\logUpdate.js",
-    "hash": "8acfb55f3da6ccaa8fc32bbaaa4e40bc4b3bd7ef5bc4011c6f60271727125656",
-    "size": 1952,
-    "lastModified": "2025-08-18T09:53:37.920Z"
+    "hash": "1a364e60a349e8d6c5612bc015c4421278d5ca95c875ad133b9a6fa07cc41dd9",
+    "size": 1947,
+    "lastModified": "2025-08-22T10:20:57.417Z"
   },
   {
-    "relativePath": "lib\\scanner.js",
-    "hash": "84839ef0f6266cd567a23e4d00a7764361e02a71cf3c0dd8237980d8d8bb51cb",
-    "size": 6169,
-    "lastModified": "2025-08-18T09:47:43.941Z"
+    "relativePath": "lib\\setupGitHooks.js",
+    "hash": "456c1d1a4ec3ef7bfc674fecd8f9d313e569f00c323d0f086b7320d8f7b2297b",
+    "size": 1830,
+    "lastModified": "2025-08-22T10:40:03.732Z"
   },
   {
     "relativePath": "lib\\utils.js",
     "hash": "5776e5fe9e9243b0e1ee7a45d05376aed145efeef950fa963f3cc7fc5cb7fa2c",
     "size": 365,
-    "lastModified": "2025-08-18T07:37:05.905Z"
+    "lastModified": "2025-08-22T10:13:22.959Z"
   },
   {
     "relativePath": "lib\\watcher.js",
     "hash": "a4b9d0b3888513b433e753cf1e70d806de6b075b34d82fc3f603cfb4820627fe",
     "size": 1628,
-    "lastModified": "2025-08-18T09:32:19.493Z"
+    "lastModified": "2025-08-22T10:13:22.967Z"
   },
   {
     "relativePath": "package-lock.json",
     "hash": "f3ecef9b5a5edda2a08367572b49a82c4d3f0473de781c8d3839eea94bc20d3f",
     "size": 33246,
-    "lastModified": "2025-08-18T09:49:51.089Z"
+    "lastModified": "2025-08-22T10:13:12.606Z"
   },
   {
     "relativePath": "package.json",
     "hash": "efa16554c95855efac7603c468fa7abc530c9efaa7c2ec3b2f9710c920efd7e3",
     "size": 446,
-    "lastModified": "2025-08-18T09:49:51.055Z"
+    "lastModified": "2025-08-22T10:13:12.623Z"
+  },
+  {
+    "relativePath": "scan.js",
+    "hash": "734e1129dc82b111c0f505b3c4574435ba3c4b546f5ae700799f1ad3180ef5a4",
+    "size": 310,
+    "lastModified": "2025-08-22T10:13:12.636Z"
+  },
+  {
+    "relativePath": "scanners\\constants.js",
+    "hash": "5850af1c4c0984a9e947a86e60de6f5572ee3b692e21a814312cdaa35a90773e",
+    "size": 568,
+    "lastModified": "2025-08-22T10:13:59.335Z"
+  },
+  {
+    "relativePath": "scanners\\dependencyScanner.js",
+    "hash": "06e28614fe89adbd1bb362b5e3c5819516afe1385983c76b40add7ac1e4ea9e8",
+    "size": 284,
+    "lastModified": "2025-08-22T10:13:59.345Z"
+  },
+  {
+    "relativePath": "scanners\\fileScanner.js",
+    "hash": "311189ed8fbe7015e26626045e2605557f02af1fca6cfb8e5081bd9260caff2f",
+    "size": 996,
+    "lastModified": "2025-08-22T10:13:59.355Z"
+  },
+  {
+    "relativePath": "scanners\\gitUtils.js",
+    "hash": "ba2d4bca7a2b677bc61eb3baa31d28171ccfd267e8f940793a9a35cae734cbc7",
+    "size": 215,
+    "lastModified": "2025-08-22T10:13:59.365Z"
+  },
+  {
+    "relativePath": "scanners\\projectScanner.js",
+    "hash": "cebee2e709d0353c9430417403f6afb650ab7b5610cc34fae887fe39b6f0b9ba",
+    "size": 1427,
+    "lastModified": "2025-08-22T10:13:59.370Z"
+  },
+  {
+    "relativePath": "scanners\\snapshot.js",
+    "hash": "69ab65d1ee4f141e5cd64098135e19fbebbd39023f7081d679f6be7e44ac63d7",
+    "size": 1546,
+    "lastModified": "2025-08-22T10:13:59.383Z"
+  },
+  {
+    "relativePath": "scanners\\treeBuilder.js",
+    "hash": "6864bef81854b731a541082ac6da6cb3654794598d5572166d3ff5573f3f02b8",
+    "size": 1312,
+    "lastModified": "2025-08-22T10:13:59.393Z"
   }
 ]
